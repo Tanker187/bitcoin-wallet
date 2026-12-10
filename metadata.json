@@ -1,0 +1,6 @@
+{
+  "name": "Bitcoin Wallet",
+  "description": "A feature-complete Bitcoin wallet web application ported from the original Android app, supporting transaction management, address book, exchange rates, payment requests, network peer monitoring, and seed backups.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
